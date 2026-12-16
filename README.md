@@ -33,7 +33,8 @@
 ## Input:
 
 ### Output:
-<img width="752" height="470" alt="empd1" src="https://github.com/user-attachments/assets/c0451d67-30d6-4770-8270-342128933be6" />
+<img width="1328" height="780" alt="Screenshot 2026-12-16 202443" src="https://github.com/user-attachments/assets/c34e4c31-8c8b-48b8-a756-d17fbd769d5e" />
+
 
 
 ### Name: Dakshinya sri.M
